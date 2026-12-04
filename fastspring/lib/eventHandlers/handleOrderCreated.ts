@@ -48,6 +48,7 @@ export async function handleOrderCreated(
         const customAttributes: {
           productId: string;
           licenseTemplateId: string;
+          entitlementSetId?: string;
           subscriptionInterval?: string;
           maxAllowedReleaseVersion?: string;
           mappingsQuantity?: string;
@@ -153,6 +154,9 @@ export async function handleOrderCreated(
         }
         if (subscriptionStartTrigger) {
           body.subscriptionStartTrigger = subscriptionStartTrigger;
+        }
+        if (customAttributes?.entitlementSetId) {
+          body.entitlementSetId = customAttributes.entitlementSetId;
         }
         if (customAttributes?.maxAllowedReleaseVersion) {
           body.maxAllowedReleaseVersion = customAttributes.maxAllowedReleaseVersion;
