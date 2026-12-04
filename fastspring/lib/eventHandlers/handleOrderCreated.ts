@@ -52,6 +52,7 @@ export async function handleOrderCreated(
           subscriptionInterval?: string;
           maxAllowedReleaseVersion?: string;
           mappingsQuantity?: string;
+          meterAttributes?: LicenseRequestModel["meterAttributes"];
           isBundle?: boolean;
         } = getCustomAttributes(item);
         let metadata: Array<{
@@ -157,6 +158,9 @@ export async function handleOrderCreated(
         }
         if (customAttributes?.entitlementSetId) {
           body.entitlementSetId = customAttributes.entitlementSetId;
+        }
+        if (customAttributes?.meterAttributes?.length) {
+          body.meterAttributes = customAttributes.meterAttributes;
         }
         if (customAttributes?.maxAllowedReleaseVersion) {
           body.maxAllowedReleaseVersion = customAttributes.maxAllowedReleaseVersion;
