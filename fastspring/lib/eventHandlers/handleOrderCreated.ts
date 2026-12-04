@@ -48,9 +48,11 @@ export async function handleOrderCreated(
         const customAttributes: {
           productId: string;
           licenseTemplateId: string;
+          entitlementSetId?: string;
           subscriptionInterval?: string;
           maxAllowedReleaseVersion?: string;
           mappingsQuantity?: string;
+          meterAttributes?: LicenseRequestModel["meterAttributes"];
           isBundle?: boolean;
         } = getCustomAttributes(item);
         let metadata: Array<{
@@ -153,6 +155,12 @@ export async function handleOrderCreated(
         }
         if (subscriptionStartTrigger) {
           body.subscriptionStartTrigger = subscriptionStartTrigger;
+        }
+        if (customAttributes?.entitlementSetId) {
+          body.entitlementSetId = customAttributes.entitlementSetId;
+        }
+        if (customAttributes?.meterAttributes?.length) {
+          body.meterAttributes = customAttributes.meterAttributes;
         }
         if (customAttributes?.maxAllowedReleaseVersion) {
           body.maxAllowedReleaseVersion = customAttributes.maxAllowedReleaseVersion;
