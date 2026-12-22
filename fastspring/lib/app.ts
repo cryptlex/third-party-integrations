@@ -56,7 +56,7 @@ app.post("/v1", async (context) => {
 
   
     // Validate the signature
-    const body = await context.req.json();
+    const body = await context.req.json<{ events: any[] }>();
     const event = body.events[0];
     let result;
     switch (event.type) {
