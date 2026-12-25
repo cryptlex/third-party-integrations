@@ -17,21 +17,22 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@hono/node-server": "1.19.7",
-    "@paddle/paddle-node-sdk": "^3.6.0",
-    "hono": "4.10.8",
-    "nanoid": "5.1.6",
-    "openapi-fetch": "0.15.0"
+    "@hono/aws-lambda": "1.0.3",
+    "@hono/node-server": "2.1.13",
+    "@paddle/paddle-node-sdk": "3.13.0",
+    "hono": "5.0.4",
+    "nanoid": "6.0.2",
+    "openapi-fetch": "0.17.0"
   },
   "devDependencies": {
-    "@cryptlex/web-api-types": "2.94.0",
-    "@tsconfig/strictest": "^2.0.8",
-    "esbuild": "0.27.1",
-    "msw": "2.12.4",
-    "msw-auto-mock": "^0.31.0",
-    "stripe": "22.3.1",
-    "typescript": "5.9.3",
-    "vite": "^7.3.1",
-    "vitest": "^4.0.18"
+    "@cryptlex/web-api-types": "2.194.0",
+    "@tsconfig/strictest": "2.0.9",
+    "esbuild": "0.28.2",
+    "msw": "3.0.13",
+    "msw-auto-mock": "0.32.1",
+    "stripe": "23.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
   }
 }

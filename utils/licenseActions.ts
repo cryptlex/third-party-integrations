@@ -32,6 +32,7 @@ export async function getLicensesBySubscriptionId(client:CtlxClientType,subscrip
         {
             params:
             {
+                // @ts-expect-error metadata filters are only supported for integrations
                 query: { "metadata.key": {eq: subscriptionIdMetadataKey}, "metadata.value": {eq:subscriptionId} }
             }
         }

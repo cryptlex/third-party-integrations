@@ -17,9 +17,8 @@
     "exactOptionalPropertyTypes": false,
     "allowJs": true,
 
-    "baseUrl": "./",
     "paths": {
-      "@shared-utils/*": ["utils/*"]
+      "@shared-utils/*": ["./utils/*"]
     }
   },
   "include": ["stripe/index.node.ts","fastspring/index.node.ts", "paddle/index.node.ts", "paddle/lib/**/*.ts", "src/**/*.ts"],
